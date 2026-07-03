@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Men's Advance — A Reading List (2011–2013)</title>
+<meta name="description" content="Every book quoted, recommended, and debated across three years of Covenant Family Church Men's Advance talks.">
+
+<style>
+  :root {
+    --paper: #f5f2ea;
+    --paper-2: #efeadd;
+    --ink: #211e19;
+    --ink-soft: #4a443a;
+    --muted: #726a5b;
+    --hair: #e0d8c6;
+    --hair-strong: #d2c8b1;
+    --oxblood: #7c2b26;
+    --steel: #3e4a54;
+    --tan: #8a7a5e;
+    --amber: #8a6d1f;
+    --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    --mono: ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+    --measure: 68ch;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .wrap {
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 0 28px 120px;
+  }
+
+  /* ---- Masthead ---- */
+  header.masthead {
+    padding: 78px 0 40px;
+    border-bottom: 2px solid var(--ink);
+    margin-bottom: 8px;
+  }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--oxblood);
+    margin: 0 0 22px;
+  }
+  h1.title {
+    font-size: clamp(42px, 8vw, 78px);
+    line-height: 0.98;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    margin: 0 0 20px;
+    text-wrap: balance;
+  }
+  .title em { font-style: italic; color: var(--oxblood); }
+  .lede {
+    font-size: 20px;
+    color: var(--ink-soft);
+    max-width: 60ch;
+    margin: 0 0 30px;
+    text-wrap: pretty;
+  }
+  .stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    border: 1px solid var(--hair-strong);
+    border-radius: 2px;
+    overflow: hidden;
+    width: fit-content;
+    max-width: 100%;
+  }
+  .stat {
+    padding: 12px 22px;
+    border-right: 1px solid var(--hair-strong);
+  }
+  .stat:last-child { border-right: 0; }
+  .stat b {
+    display: block;
+    font-size: 26px;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+  }
+  .stat span {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .note {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 26px 0 0;
+    max-width: var(--measure);
+    font-style: italic;
+  }
+
+  /* ---- Legend ---- */
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    padding: 20px 0 4px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--hair);
+  }
+  .legend .lg {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .swatch {
+    width: 22px; height: 3px; border-radius: 2px; flex: none;
+  }
+  .sw-rec { background: var(--oxblood); }
+  .sw-quote { background: var(--steel); }
+  .sw-note { background: var(--tan); }
+  .sw-warn { background: var(--amber); }
+
+  /* ---- Year ---- */
+  .year {
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+    margin: 64px 0 8px;
+    padding-top: 20px;
+  }
+  .year:first-of-type { margin-top: 40px; }
+  .year h2 {
+    font-family: var(--mono);
+    font-size: clamp(46px, 10vw, 72px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+    margin: 0;
+    color: var(--ink);
+  }
+  .year .yr-meta {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .year .yr-meta strong { color: var(--oxblood); font-weight: 400; }
+
+  /* ---- Talk ---- */
+  .talk {
+    margin-top: 40px;
+    padding-left: 0;
+  }
+  .talk-head {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--hair);
+    margin-bottom: 4px;
+  }
+  .talk-num {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--oxblood);
+    font-variant-numeric: tabular-nums;
+    flex: none;
+    padding-top: 3px;
+  }
+  .talk-title {
+    font-size: 23px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.01em;
+  }
+  .talk-speaker {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-left: auto;
+    align-self: flex-end;
+    padding-bottom: 3px;
+    white-space: nowrap;
+  }
+
+  .entries { display: flex; flex-direction: column; }
+
+  .entry {
+    display: grid;
+    grid-template-columns: 132px 1fr;
+    gap: 4px 22px;
+    padding: 16px 0 16px 16px;
+    border-left: 3px solid var(--tan);
+    border-bottom: 1px solid var(--hair);
+  }
+  .entry:last-child { border-bottom: 0; }
+  .entry.rec  { border-left-color: var(--oxblood); }
+  .entry.quote{ border-left-color: var(--steel); }
+  .entry.note { border-left-color: var(--tan); }
+  .entry.warn { border-left-color: var(--amber); }
+
+  .entry .tag {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding-top: 5px;
+  }
+  .entry.rec  .tag { color: var(--oxblood); }
+  .entry.quote .tag { color: var(--steel); }
+  .entry.note .tag { color: var(--tan); }
+  .entry.warn .tag { color: var(--amber); }
+
+  .entry .body { min-width: 0; }
+  .entry .bk {
+    font-style: italic;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .entry .auth {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: 0.04em;
+    color: var(--ink-soft);
+    text-transform: none;
+  }
+  .entry .ctx {
+    font-size: 15px;
+    color: var(--muted);
+    margin-top: 5px;
+    max-width: var(--measure);
+    text-wrap: pretty;
+  }
+  .flag { color: var(--amber); font-style: italic; }
+
+  .also {
+    font-size: 14px;
+    color: var(--muted);
+    padding: 14px 0 2px 16px;
+    max-width: var(--measure);
+    text-wrap: pretty;
+  }
+  .also b {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    font-weight: 400;
+    margin-right: 8px;
+  }
+
+  /* ---- Shelf (consolidated) ---- */
+  .shelf { margin-top: 84px; padding-top: 30px; border-top: 2px solid var(--ink); }
+  .shelf h2 {
+    font-size: clamp(30px, 5vw, 40px);
+    margin: 0 0 8px;
+    letter-spacing: -0.01em;
+  }
+  .shelf .sub { color: var(--muted); margin: 0 0 34px; font-size: 16px; }
+  .cats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 34px 40px;
+  }
+  .cat h3 {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--oxblood);
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--hair);
+  }
+  .cat ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+  .cat li { font-size: 15px; line-height: 1.4; }
+  .cat li em { font-style: italic; font-weight: 700; }
+  .cat li span { color: var(--muted); font-family: var(--mono); font-size: 11px; display: block; margin-top: 1px; }
+
+  footer {
+    margin-top: 70px;
+    padding-top: 24px;
+    border-top: 1px solid var(--hair);
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  a { color: var(--oxblood); }
+  :focus-visible { outline: 2px solid var(--oxblood); outline-offset: 3px; }
+
+  @media (max-width: 620px) {
+    .entry { grid-template-columns: 1fr; gap: 6px; }
+    .entry .tag { padding-top: 0; }
+    .talk-speaker { margin-left: 0; }
+    .talk-head { flex-wrap: wrap; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .year, .talk, .shelf { animation: rise .6s ease both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="eyebrow">Covenant Family Church (OPC) · Men's Advance</p>
+    <h1 class="title">The Books They <em>Read to Us</em></h1>
+    <p class="lede">Every non-Bible book quoted, recommended, or argued with across three years of Men's Advance talks — 2011 through 2013.</p>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>Years</span></div>
+      <div class="stat"><b>18</b><span>Talks</span></div>
+      <div class="stat"><b>50+</b><span>Books</span></div>
+      <div class="stat"><b>4</b><span>Speakers</span></div>
+    </div>
+    <p class="note">Drawn from the auto-generated sermon transcripts, so titles and names occasionally required correction; a few items flagged in amber remain uncertain in the source.</p>
+  </header>
+
+  <div class="legend">
+    <span class="lg"><span class="swatch sw-rec"></span>Recommended</span>
+    <span class="lg"><span class="swatch sw-quote"></span>Quoted</span>
+    <span class="lg"><span class="swatch sw-note"></span>Referenced / Mentioned</span>
+    <span class="lg"><span class="swatch sw-warn"></span>Critiqued / Uncertain</span>
+  </div>
+
+  <!-- ============ 2011 ============ -->
+  <div class="year">
+    <h2>2011</h2>
+    <div class="yr-meta"><strong>Perseverance</strong><br>6 talks · Marcus Serven, Derek Carlsen</div>
+  </div>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">01</span><h3 class="talk-title">Kept By the Power of God</h3><span class="talk-speaker">Marcus Serven</span></div>
+    <div class="entries">
+      <div class="entry quote">
+        <div class="tag">Quoted</div>
+        <div class="body"><span class="bk">Westminster Confession of Faith</span> <span class="auth">— Reformed confession</span><p class="ctx">Ch. 17, "Of the Perseverance of the Saints," read and expounded.</p></div>
+      </div>
+      <div class="entry note">
+        <div class="tag">Referenced</div>
+        <div class="body"><span class="bk">Trinity Hymnal</span> <span class="auth">— Presbyterian/OPC hymnal</span><p class="ctx">Cited as where to find the Confession text.</p></div>
+      </div>
+      <div class="entry warn">
+        <div class="tag">Quoted · con</div>
+        <div class="body"><span class="bk">Bhagavad Gita</span> &amp; <span class="bk">The Upanishads</span> <span class="auth">— Hindu scripture</span><p class="ctx">Quoted inside a Gandhi quotation, as a foil to Christian hope.</p></div>
+      </div>
+    </div>
+    <p class="also"><b>Also</b> Charles Spurgeon quoted ("that's how the snail reached the ark").</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">02</span><h3 class="talk-title">Bearing Fruit and Pleasing God</h3><span class="talk-speaker">Derek Carlsen</span></div>
+    <div class="entries">
+      <div class="entry quote">
+        <div class="tag">Quoted</div>
+        <div class="body"><span class="bk">Westminster Shorter Catechism</span> <span class="auth">— Reformed catechism</span><p class="ctx">Q.14's definition of sin.</p></div>
+      </div>
+      <div class="entry quote">
+        <div class="tag">Quoted</div>
+        <div class="body"><span class="bk">Biography of John Brown of Haddington</span> <span class="auth">— Robert Mackenzie</span><p class="ctx">The barefoot shepherd boy who walked to St Andrews for a Greek New Testament.</p></div>
+      </div>
+    </div>
+    <p class="also"><b>Also</b> Cornelius Van Til quoted; <em>Little House on the Prairie</em> mentioned.</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">03</span><h3 class="talk-title">Loving Servant Leadership</h3><span class="talk-speaker">Derek Carlsen</span></div>
+    <div class="entries">
+      <div class="entry rec">
+        <div class="tag">Recommended</div>
+        <div class="body"><span class="bk">The story of Braveheart / William Wallace</span> <span class="auth">— historical account</span><p class="ctx">"A credible story and I suggest you read it if you haven't."</p></div>
+      </div>
+    </div>
+    <p class="also"><b>Also</b> Leonardo da Vinci's <em>Last Supper</em> critiqued as bad history.</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">04</span><h3 class="talk-title">Child Training and Discipline</h3><span class="talk-speaker">Marcus Serven</span></div>
+    <div class="entries">
+      <div class="entry rec">
+        <div class="tag">Rec · quoted</div>
+        <div class="body"><span class="bk">The Adventure of Missionary Heroism</span> <span class="auth">— pub. Vision Forum</span><p class="ctx">"You should read this book to your children." Source of the John Paton story.</p></div>
+      </div>
+      <div class="entry quote">
+        <div class="tag">Quoted</div>
+        <div class="body"><span class="bk">Autobiography / Journal of John G. Paton</span> <span class="auth">— John G. Paton</span><p class="ctx">Paton listening at the door to his father's prayers; the parting on the road.</p></div>
+      </div>
+      <div class="entry warn">
+        <div class="tag">Negative</div>
+        <div class="body"><span class="bk">Baby and Child Care</span> <span class="auth">— Dr. Benjamin Spock</span><p class="ctx">Told to "throw it out" in favor of the book of Proverbs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">05</span><h3 class="talk-title">Seek First the Kingdom of God</h3><span class="talk-speaker">Derek Carlsen</span></div>
+    <div class="entries">
+      <div class="entry note">
+        <div class="tag">Mentioned</div>
+        <div class="body"><span class="bk">Your God Is Too Small</span> <span class="auth">— J. B. Phillips</span><p class="ctx">Named as the model for a hypothetical "Your Kingdom Is Too Small."</p></div>
+      </div>
+    </div>
+    <p class="also"><b>Also</b> Captain Scott's Antarctic diary and a John Wayne film ("courage is being scared to death but saddling up anyway").</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">06</span><h3 class="talk-title">Enduring to the End</h3><span class="talk-speaker">Marcus Serven</span></div>
+    <p class="also">No named books beyond Scripture; built on the stories of Robert Moffat and David Livingstone.</p>
+  </section>
+
+  <!-- ============ 2012 ============ -->
+  <div class="year">
+    <h2>2012</h2>
+    <div class="yr-meta"><strong>Heroes &amp; Church History</strong><br>7 talks · Marcus Serven, Joe Morecraft III</div>
+  </div>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">01</span><h3 class="talk-title">Heroes: Why We Must Have Them</h3><span class="talk-speaker">Marcus Serven</span></div>
+    <div class="entries">
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Great Leaders of the Christian Church</span> <span class="auth">— John Woodbridge (ed.)</span><p class="ctx">45–50 short lives from church history; an early influence on the speaker.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Heroes</span> <span class="auth">— Iain Murray</span><p class="ctx">Given away at the conference; "resonated well with my soul."</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">The Confessions</span> <span class="auth">— Augustine</span><p class="ctx">"If you're going to read anything about Augustine, start with The Confessions."</p></div></div>
+      <div class="entry quote"><div class="tag">Rec · quoted</div><div class="body"><span class="bk">The City of God</span> <span class="auth">— Augustine</span><p class="ctx">The "two cities formed by two loves" passage; "well worth reading."</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Christian Leaders of the 18th Century</span> <span class="auth">— J. C. Ryle</span><p class="ctx">Source on Daniel Rowlands; "a great book and I commend it."</p></div></div>
+    </div>
+    <p class="also"><b>Also</b> C. S. Lewis, Pelagius, Arius quoted; Plutarch's <em>Lives</em>, George Müller's journal, the Nicene/Chalcedon creeds.</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">02</span><h3 class="talk-title">Two Thousand Years of Martyrs</h3><span class="talk-speaker">Joe Morecraft III</span></div>
+    <div class="entries">
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">The Great Christian Revolution</span> <span class="auth">— Otto Scott</span><p class="ctx">"If you want to read one book on the Reformation, I highly recommend…"</p></div></div>
+      <div class="entry quote"><div class="tag">Quoted</div><div class="body"><span class="bk">Foxe's Book of Martyrs</span> <span class="auth">— John Foxe</span><p class="ctx">Waldensian persecution; Cranmer's execution.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">A Fragrance of Oppression</span> <span class="auth">— Herbert Schlossberg &amp; Marvin Olasky</span><p class="ctx">Modern persecution; tells Joseph Ton's story.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Persecution</span> <span class="auth">— David Limbaugh</span><p class="ctx">On the war against Christianity; modern persecution.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Faith Under Fire in Sudan</span> <span class="auth">— Peter Hammond</span><p class="ctx">Modern persecution.</p></div></div>
+      <div class="entry quote"><div class="tag">Quoted</div><div class="body"><span class="bk">The City of God</span> <span class="auth">— Augustine</span><p class="ctx">"The blood of the martyrs is the seed of the church."</p></div></div>
+      <div class="entry note"><div class="tag">Mentioned</div><div class="body"><span class="bk">Robinson Crusoe</span> <span class="auth">— Daniel Defoe</span><p class="ctx">Only to identify Defoe, who is quoted on English cruelties.</p></div></div>
+    </div>
+    <p class="also"><b>Also</b> Robert E. Lee, R. J. Rushdoony, Joseph Ton quoted; the film <em>Lady Jane Grey</em> recommended; Vasari's massacre painting.</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">03</span><h3 class="talk-title">The Iona Christians</h3><span class="talk-speaker">Joe Morecraft III</span></div>
+    <div class="entries">
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">How the Irish Saved Civilization</span> <span class="auth">— Thomas Cahill</span><p class="ctx">"Highly recommend it… a fairly accurate history… a good read."</p></div></div>
+      <div class="entry note"><div class="tag">Referenced</div><div class="body"><span class="bk">The Voyage of Brendan</span> <span class="auth">— trad. St. Brendan (the <em>Navigatio</em>)</span><p class="ctx">Still sold at secular bookstores; Brendan's voyages.</p></div></div>
+    </div>
+    <p class="also"><b>Also</b> Doug Wilson, J. H. Merle d'Aubigné, Kenneth Clark, Tertullian quoted; Patrick's "Deer's Cry" and "Be Thou My Vision"; the Cathach psalter. Film <em>Braveheart</em> discussed.</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">04</span><h3 class="talk-title">Four Reformers</h3><span class="talk-speaker">Marcus Serven</span></div>
+    <div class="entries">
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Here I Stand</span> <span class="auth">— Roland Bainton</span><p class="ctx">Luther biography; "wonderful," though the author is a "liberal Protestant."</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Reformation Heroes</span> <span class="auth">— on the book table</span><p class="ctx">Stories of the reformers.</p></div></div>
+      <div class="entry rec"><div class="tag">Commended</div><div class="body"><span class="bk">Institutes of the Christian Religion</span> <span class="auth">— John Calvin</span><p class="ctx">"Highly commend[ed]."</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Leaders of the Christian Church</span> <span class="auth">— compilation</span><p class="ctx">Covers Hus, Luther, and others.</p></div></div>
+      <div class="entry warn"><div class="tag">Critiqued</div><div class="body"><span class="bk">Catholic Encyclopedia</span> <span class="auth">— reference work</span><p class="ctx">Its labeling of Hus and Wycliffe as heretics.</p></div></div>
+    </div>
+    <p class="also"><b>Also</b> Alister McGrath ("a dangerous idea"), Van Til, Theodore Beza quoted; Luther's 95 Theses and "A Mighty Fortress"; Erasmus's Greek New Testament.</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">05</span><h3 class="talk-title">Oliver Cromwell</h3><span class="talk-speaker">Joe Morecraft III</span></div>
+    <div class="entries">
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">The Tyrannicide Brief</span> <span class="auth">— Geoffrey Robertson</span><p class="ctx">"Great book" defending the legality of Charles I's execution.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Cromwell: An Honourable Enemy</span> <span class="auth">— Tom Reilly</span><p class="ctx">Defends Cromwell from the Irish-genocide charge; by an Irish Catholic.</p></div></div>
+      <div class="entry note"><div class="tag">Mentioned</div><div class="body"><span class="bk">A History of the World</span> <span class="auth">— Sir Walter Raleigh</span><p class="ctx">Referenced re: navigation and discoveries.</p></div></div>
+    </div>
+    <p class="also"><b>Also</b> Theodore Roosevelt, Thomas Carlyle, Merle d'Aubigné, J. I. Packer, Gary North, Richard Baxter quoted; the Book of Common Prayer, Synod of Dort, Solemn League and Covenant.</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">06</span><h3 class="talk-title">Fishers of Men</h3><span class="talk-speaker">Marcus Serven</span></div>
+    <div class="entries">
+      <div class="entry quote"><div class="tag">Rec · quoted</div><div class="body"><span class="bk">The Life of God in the Soul of Man</span> <span class="auth">— Henry Scougal</span><p class="ctx">The book that helped lead Whitefield to conversion.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">The Expository Genius of John Calvin</span> <span class="auth">— Steven J. Lawson</span><p class="ctx">Good introduction to Calvin as a preacher.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">The History of the Reformation in Scotland</span> <span class="auth">— John Knox</span><p class="ctx">Knox's own account; his dialogues with Mary, Queen of Scots.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Sermons</span> <span class="auth">— George Whitefield</span><p class="ctx">Whitefield's sermons, via Banner of Truth.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">George Whitefield</span> (2 vol. + paperback) <span class="auth">— Arnold Dallimore</span><p class="ctx">"The best" Whitefield biography.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">David Livingstone: The Truth Behind the Legend</span> <span class="auth">— Rob Mackenzie</span><p class="ctx">"The best biography in print" of Livingstone (Christian Focus).</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Spurgeon: A New Biography</span> <span class="auth">— Arnold Dallimore</span><p class="ctx">The speaker's favorite Spurgeon biography.</p></div></div>
+    </div>
+    <p class="also"><b>Also</b> Benjamin Franklin &amp; Nathan Cole on hearing Whitefield; Cowper's tribute poem; Gilbert Tennent's "Danger of an Unconverted Ministry"; David Brainerd's diary; the Wesleys' magazine <em>The Arminian</em>.</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">07</span><h3 class="talk-title">Q &amp; A Discussion</h3><span class="talk-speaker">Marcus Serven</span></div>
+    <div class="entries">
+      <div class="entry rec"><div class="tag">Commended</div><div class="body"><span class="bk">Institutes of Biblical Law</span> <span class="auth">— R. J. Rushdoony</span><p class="ctx">"The most important book published in the 20th century."</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">By This Standard</span> &amp; <span class="bk">No Other Standard</span> <span class="auth">— Greg Bahnsen</span><p class="ctx">"Classics… have your sons read [them]."</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Competent to Counsel</span> &amp; <span class="bk">The Christian Counselor's Manual</span> <span class="auth">— Jay Adams</span><p class="ctx">"Every Christian father ought to read… indispensable for fathers."</p></div></div>
+      <div class="entry note"><div class="tag">Mentioned</div><div class="body"><span class="bk">John MacArthur: A Biography</span> <span class="auth">— Iain Murray</span><p class="ctx">"Very fine new biography" (Banner of Truth); not yet read by the speaker.</p></div></div>
+    </div>
+    <p class="also"><b>Also</b> Calvin on self-denial quoted; R. C. Sproul's and MacArthur's teaching ministries; Bahnsen's tapes.</p>
+  </section>
+
+  <!-- ============ 2013 ============ -->
+  <div class="year">
+    <h2>2013</h2>
+    <div class="yr-meta"><strong>Discipleship</strong><br>5 talks · Marcus Serven, Kevin Swanson</div>
+  </div>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">01</span><h3 class="talk-title">Jesus and His Men</h3><span class="talk-speaker">Marcus Serven</span></div>
+    <div class="entries">
+      <div class="entry quote"><div class="tag">Rec · quoted</div><div class="body"><span class="bk">The Master Plan of Evangelism</span> <span class="auth">— Robert E. Coleman</span><p class="ctx">A "window into Christ's methodology" of discipleship.</p></div></div>
+      <div class="entry quote"><div class="tag">Quoted</div><div class="body"><span class="bk">The Cost of Discipleship</span> <span class="auth">— Dietrich Bonhoeffer</span><p class="ctx">"Not an easy book, but well worth the time"; cheap grace vs. costly discipleship.</p></div></div>
+      <div class="entry note"><div class="tag">Source</div><div class="body"><span class="bk">Foxe's Book of Martyrs</span> <span class="auth">— John Foxe</span><p class="ctx">Handout of early-church martyr stories.</p></div></div>
+      <div class="entry quote"><div class="tag">Quoted</div><div class="body"><span class="bk">The Martyrdom of Polycarp</span> <span class="auth">— Apostolic Fathers</span><p class="ctx">Polycarp's exchange with the Roman proconsul.</p></div></div>
+    </div>
+    <p class="also"><b>Also</b> Tertullian quoted ("the blood of the martyrs is the seed of the church").</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">02</span><h3 class="talk-title">The New "Dark Ages"</h3><span class="talk-speaker">Kevin Swanson</span></div>
+    <div class="entries">
+      <div class="entry note"><div class="tag">Own work</div><div class="body"><span class="bk">Apostate</span> <span class="auth">— Kevin Swanson (the speaker)</span><p class="ctx">His then-in-progress book on "what ruined Western civilization."</p></div></div>
+      <div class="entry warn"><div class="tag">Critiqued</div><div class="body"><span class="bk">How Should We Then Live?</span> <span class="auth">— Francis Schaeffer</span><p class="ctx">"He forgot the last chapter… we live by the law of God."</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">The Confessions</span> <span class="auth">— Augustine</span><p class="ctx">Proposed Christian-curriculum reading.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">The Confession</span> <span class="auth">— St. Patrick</span><p class="ctx">Proposed Christian-curriculum reading.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">The History of the Reformation in Scotland</span> <span class="auth">— John Knox</span><p class="ctx">Recommended Christian reading.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">The Pilgrim's Progress</span> &amp; <span class="bk">Grace Abounding</span> <span class="auth">— John Bunyan</span><p class="ctx">Recommended Christian reading.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">The Imitation of Christ</span> <span class="auth">— Thomas à Kempis</span><p class="ctx">Recommended Christian reading.</p></div></div>
+    </div>
+    <p class="also"><b>Also</b> Al Mohler, Eisenhower, Voddie Baucham, Bede quoted; Sartre &amp; Emerson discussed; <em>World</em> magazine; the documentary <em>The Drop Box</em>.</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">03</span><h3 class="talk-title">Discipleship at Home</h3><span class="talk-speaker">Marcus Serven</span></div>
+    <div class="entries">
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">Recovering Biblical Manhood and Womanhood</span> <span class="auth">— John Piper &amp; Wayne Grudem (eds.)</span><p class="ctx">"A great book… destroys [egalitarian] arguments; I would highly commend it."</p></div></div>
+    </div>
+    <p class="also"><b>Also</b> George Whitefield's journal quoted on the "Log College."</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">04</span><h3 class="talk-title">Discipleship at Church</h3><span class="talk-speaker">Kevin Swanson</span></div>
+    <div class="entries">
+      <div class="entry warn"><div class="tag">Rec · unclear</div><div class="body"><span class="bk">The Princess Adelina</span> <span class="auth">— title/author uncertain in transcript</span><p class="ctx">Described as one of the only resources on the Chaldean/Celtic church. <span class="flag">Exact title unconfirmed.</span></p></div></div>
+      <div class="entry note"><div class="tag">Anecdote</div><div class="body"><span class="bk">Franklin Day Planner</span> <span class="auth">— Franklin/Covey</span><p class="ctx">His youthful goal-setting — an example of over-control (not a book proper).</p></div></div>
+    </div>
+    <p class="also"><b>Also</b> "Aristotelian ethics" and the Aquinas model critiqued; R. C. Sproul quoted; Justin Martyr on early baptism.</p>
+  </section>
+
+  <section class="talk">
+    <div class="talk-head"><span class="talk-num">05</span><h3 class="talk-title">Raising Disciple-Makers</h3><span class="talk-speaker">Kevin Swanson</span></div>
+    <div class="entries">
+      <div class="entry quote"><div class="tag">Rec · quoted</div><div class="body"><span class="bk">Autobiography of John G. Paton</span> <span class="auth">— John G. Paton</span><p class="ctx">"One of the greatest autobiographies ever written… I never get tired of reading it"; read it to your children.</p></div></div>
+      <div class="entry rec"><div class="tag">Recommended</div><div class="body"><span class="bk">G. A. Henty novels</span> <span class="auth">— G. A. Henty</span><p class="ctx">Historical fiction cited as good reading for boys.</p></div></div>
+    </div>
+    <p class="also"><b>Also</b> C. T. Studd and Calvin (on 1 Tim. 2:8) quoted; the NCFIC film <em>Divided</em> discussed; a Lifeway Research chart.</p>
+  </section>
+
+  <!-- ============ Shelf ============ -->
+  <section class="shelf">
+    <h2>The Whole Shelf</h2>
+    <p class="sub">Every distinct book pulled together, by kind.</p>
+    <div class="cats">
+      <div class="cat">
+        <h3>Church History &amp; Biography</h3>
+        <ul>
+          <li><em>Great Leaders of the Christian Church</em><span>John Woodbridge (ed.)</span></li>
+          <li><em>Heroes</em> · <em>John MacArthur: A Biography</em><span>Iain Murray</span></li>
+          <li><em>Christian Leaders of the 18th Century</em><span>J. C. Ryle</span></li>
+          <li><em>The Great Christian Revolution</em><span>Otto Scott</span></li>
+          <li><em>How the Irish Saved Civilization</em><span>Thomas Cahill</span></li>
+          <li><em>Here I Stand</em> (Luther)<span>Roland Bainton</span></li>
+          <li><em>George Whitefield</em> · <em>Spurgeon: A New Biography</em><span>Arnold Dallimore</span></li>
+          <li><em>The Expository Genius of John Calvin</em><span>Steven J. Lawson</span></li>
+          <li><em>David Livingstone: The Truth Behind the Legend</em><span>Rob Mackenzie</span></li>
+          <li><em>Biography of John Brown of Haddington</em><span>Robert Mackenzie</span></li>
+          <li><em>The Tyrannicide Brief</em><span>Geoffrey Robertson</span></li>
+          <li><em>Cromwell: An Honourable Enemy</em><span>Tom Reilly</span></li>
+          <li><em>Autobiography of John G. Paton</em><span>John G. Paton</span></li>
+          <li><em>The Adventure of Missionary Heroism</em><span>Vision Forum</span></li>
+        </ul>
+      </div>
+      <div class="cat">
+        <h3>Primary &amp; Classic Texts</h3>
+        <ul>
+          <li><em>The Confessions</em> · <em>The City of God</em><span>Augustine</span></li>
+          <li><em>The Confession</em><span>St. Patrick</span></li>
+          <li><em>The History of the Reformation in Scotland</em><span>John Knox</span></li>
+          <li><em>Institutes of the Christian Religion</em><span>John Calvin</span></li>
+          <li><em>The Pilgrim's Progress</em> · <em>Grace Abounding</em><span>John Bunyan</span></li>
+          <li><em>The Imitation of Christ</em><span>Thomas à Kempis</span></li>
+          <li><em>The Life of God in the Soul of Man</em><span>Henry Scougal</span></li>
+          <li><em>Sermons</em><span>George Whitefield</span></li>
+          <li><em>Westminster Confession &amp; Shorter Catechism</em><span>Reformed standards</span></li>
+        </ul>
+      </div>
+      <div class="cat">
+        <h3>Theology &amp; Discipleship</h3>
+        <ul>
+          <li><em>Institutes of Biblical Law</em><span>R. J. Rushdoony</span></li>
+          <li><em>By This Standard</em> · <em>No Other Standard</em><span>Greg Bahnsen</span></li>
+          <li><em>Competent to Counsel</em> · <em>The Christian Counselor's Manual</em><span>Jay Adams</span></li>
+          <li><em>The Master Plan of Evangelism</em><span>Robert E. Coleman</span></li>
+          <li><em>The Cost of Discipleship</em><span>Dietrich Bonhoeffer</span></li>
+          <li><em>Recovering Biblical Manhood and Womanhood</em><span>Piper &amp; Grudem (eds.)</span></li>
+          <li><em>Apostate</em><span>Kevin Swanson</span></li>
+          <li><em>G. A. Henty novels</em> (for boys)<span>G. A. Henty</span></li>
+        </ul>
+      </div>
+      <div class="cat">
+        <h3>Persecution &amp; Martyrdom</h3>
+        <ul>
+          <li><em>Foxe's Book of Martyrs</em><span>John Foxe</span></li>
+          <li><em>The Martyrdom of Polycarp</em><span>Apostolic Fathers</span></li>
+          <li><em>A Fragrance of Oppression</em><span>Schlossberg &amp; Olasky</span></li>
+          <li><em>Persecution</em><span>David Limbaugh</span></li>
+          <li><em>Faith Under Fire in Sudan</em><span>Peter Hammond</span></li>
+        </ul>
+      </div>
+      <div class="cat">
+        <h3>Critiqued or Mentioned Negatively</h3>
+        <ul>
+          <li><em>How Should We Then Live?</em> — "forgot the last chapter"<span>Francis Schaeffer</span></li>
+          <li><em>Catholic Encyclopedia</em> — on Hus &amp; Wycliffe<span>reference work</span></li>
+          <li><em>Baby and Child Care</em> — "throw it out"<span>Dr. Benjamin Spock</span></li>
+          <li><em>Bhagavad Gita</em> · <em>Upanishads</em> — Gandhi foil<span>Hindu scripture</span></li>
+        </ul>
+      </div>
+      <div class="cat">
+        <h3>Other Recommended</h3>
+        <ul>
+          <li><em>Your God Is Too Small</em><span>J. B. Phillips</span></li>
+          <li><em>Reformation Heroes</em> · <em>Leaders of the Christian Church</em><span>compilations</span></li>
+          <li><em>The Voyage of Brendan</em> (Navigatio)<span>trad. St. Brendan</span></li>
+          <li>The story of <em>Braveheart</em> / William Wallace<span>historical account</span></li>
+          <li><em>Trinity Hymnal</em><span>Presbyterian/OPC</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Compiled from SermonAudio series 47251 · 47250 · 47249 &nbsp;—&nbsp; Covenant Family Church (OPC)<br>
+    Transcripts auto-generated; author names corrected where garbled, uncertain items flagged.
+  </footer>
+
+</div>
+</body>
+</html>
